@@ -1,29 +1,22 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tropical Survival Island - Three.js Prototype</title>
-  <link rel="stylesheet" href="style.css">
-
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
-        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
-      }
-    }
-  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prison Simulator 3D</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Подключаем библиотеку Three.js для 3D прямо из интернета -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- Подключаем загрузчик файлов GLB -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+  <!-- Подключаем вращение камеры мышкой -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 </head>
 <body>
-  <div id="ui-overlay">
-    <h1>Остров Выживания</h1>
-    <p><strong>W, A, S, D</strong> / Стрелки: Ходьба • <strong>Shift</strong>: Бег</p>
-    <p>Мышь (зажать ЛКМ): Вращение камеры • Колесо: Приближение / Отдаление</p>
+  <div id="ui">
+    <h1>Тюремный симулятор</h1>
+    <p>Вращай мышкой (ЛКМ), перемещай (ПКМ), приближай (колесико)</p>
   </div>
-
-  <div id="canvas-container"></div>
-
-  <script type="module" src="main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
