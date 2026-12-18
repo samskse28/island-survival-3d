@@ -9,7 +9,7 @@ body, html {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background-color: #87ceeb;
+  background-color: #b5e2fa; /* Светлый лазурный фон */
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
@@ -23,25 +23,25 @@ body, html {
   position: absolute;
   top: 20px;
   left: 20px;
-  background: rgba(10, 25, 40, 0.65);
+  background: rgba(12, 32, 50, 0.6);
   backdrop-filter: blur(8px);
   color: #ffffff;
-  padding: 14px 20px;
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
   pointer-events: none;
   z-index: 10;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
 }
 
 #ui-overlay h1 {
-  font-size: 18px;
-  letter-spacing: 0.5px;
-  margin-bottom: 4px;
+  font-size: 17px;
+  letter-spacing: 0.4px;
+  margin-bottom: 3px;
   font-weight: 600;
 }
 
 #ui-overlay p {
-  font-size: 13px;
-  color: #c0d8ef;
+  font-size: 12px;
+  color: #d2e7f8;
 }
