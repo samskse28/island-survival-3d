@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tropical Survival Island - Three.js Prototype</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Импорт Three.js и OrbitControls через официальный CDN / Import Maps -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="ui-overlay">
+    <h1>Остров Выживания</h1>
+    <p>ЛКМ: Вращение • ПКМ: Панорамирование • Колесо: Приближение / Отдаление</p>
+  </div>
+
+  <div id="canvas-container"></div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
